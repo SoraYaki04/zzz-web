@@ -1,20 +1,19 @@
 # Zenless Zone Zero - Character Showcase
 
-Halaman karakter interaktif dengan animasi, parallax, dan navigasi antar karakter.
+Interactive character page featuring animations, parallax effects, and navigation between characters.
 
-**[Lihat demo langsung](https://zzz-web-five.vercel.app/)**
+**[Web demo](https://zzz-web-five.vercel.app/)**
 
 ![Preview](docs/astrayao-page.png)
 
-## Fitur
-- Tiga halaman karakter dengan warna tema masing-masing
-- Navigasi lewat navbar dan tombol panah keyboard
-- Animasi masuk, watermark berjalan tanpa henti, dan efek parallax mouse
-- Tampilan responsif (desktop dan mobile)
+## Features
+- Three character pages, each with its own theme color
+- Navigation via a navbar and keyboard arrow keys
+- Entrance animations, a continuously scrolling watermark, and mouse-driven parallax effects
+- Responsive layout (desktop and mobile)
 
-## Teknologi
+## Technology
 React, Vite, Tailwind CSS
 
-## Catatan
-Source code bersifat private. Proyek ini adalah karya penggemar
-non-komersial. Karakter dan gambar adalah milik pemilik aslinya.
+## Notes
+This project is a non-commercial fan creation. Characters and images belong to their respective original owners.
