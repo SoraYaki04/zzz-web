@@ -13,7 +13,6 @@ This project recreates the stylized, kinetic UI aesthetic of Zenless Zone Zero o
 ## Features
 
 - **Dynamic Character Themes:** Three distinct character profiles, each configured with a dedicated accent color scheme and visual assets.
-- **Multi-Input Navigation:** Switch seamlessly between characters using the top navigation bar or keyboard arrow keys (`ArrowLeft` / `ArrowRight`).
 - **Motion & Depth Effects:** Staggered entrance animations, an infinite scrolling background watermark, and interactive mouse-tracking parallax layers.
 
 ## Tech Stack
